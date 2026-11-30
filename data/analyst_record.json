@@ -712,6 +712,9 @@
       }
     },
     "INTU": {
+      "dividend_payment": {
+        "date": "2027-01-15"
+      },
       "earnings": {
         "confirmed": false,
         "date": "2027-02-24",
@@ -990,9 +993,6 @@
         "finnhub": "2027-01-25",
         "revenue_estimate": 7946973304,
         "yahoo": "2027-01-27"
-      },
-      "ex_dividend": {
-        "date": "2026-11-27"
       }
     },
     "NFLX": {
@@ -1158,9 +1158,6 @@
       }
     },
     "SBUX": {
-      "dividend_payment": {
-        "date": "2026-11-27"
-      },
       "earnings": {
         "confirmed": false,
         "date": "2027-01-27",
@@ -1171,9 +1168,6 @@
       }
     },
     "SCHW": {
-      "dividend_payment": {
-        "date": "2026-11-27"
-      },
       "earnings": {
         "confirmed": true,
         "date": "2027-01-21",
@@ -1189,7 +1183,7 @@
         "eps_estimate": 7.2699,
         "finnhub": "2027-01-27",
         "revenue_estimate": 12662010454,
-        "yahoo": "2027-02-15"
+        "yahoo": "2027-02-10"
       }
     },
     "SO": {
@@ -1290,6 +1284,9 @@
       }
     },
     "UNP": {
+      "dividend_payment": {
+        "date": "2026-12-30"
+      },
       "earnings": {
         "confirmed": true,
         "date": "2027-01-26",
@@ -1395,8 +1392,8 @@
       }
     }
   },
-  "events_from": "2026-11-27",
-  "generated": "2026-11-27T15:46:07+00:00",
+  "events_from": "2026-11-30",
+  "generated": "2026-11-30T17:39:46+00:00",
   "tickers": {
     "AAPL": {
       "numberOfAnalystOpinions": 39,
@@ -1499,7 +1496,7 @@
       "recommendationKey": "buy",
       "targetHighPrice": 425.0,
       "targetLowPrice": 329.0,
-      "targetMeanPrice": 364.78708,
+      "targetMeanPrice": 363.915,
       "targetMedianPrice": 361.0
     },
     "BA": {
@@ -1651,7 +1648,7 @@
       "recommendationKey": "buy",
       "targetHighPrice": 700.0,
       "targetLowPrice": 325.0,
-      "targetMeanPrice": 498.36,
+      "targetMeanPrice": 493.96,
       "targetMedianPrice": 510.0
     },
     "DHR": {
@@ -1746,12 +1743,12 @@
       "targetMedianPrice": 380.0
     },
     "GOOGL": {
-      "numberOfAnalystOpinions": 54,
+      "numberOfAnalystOpinions": 53,
       "recommendationKey": "strong_buy",
       "targetHighPrice": 500.0,
       "targetLowPrice": 300.0,
-      "targetMeanPrice": 395.1078,
-      "targetMedianPrice": 388.5
+      "targetMeanPrice": 395.01547,
+      "targetMedianPrice": 387.0
     },
     "GS": {
       "numberOfAnalystOpinions": 21,
@@ -1782,16 +1779,16 @@
       "recommendationKey": "hold",
       "targetHighPrice": 160.0,
       "targetLowPrice": 60.0,
-      "targetMeanPrice": 90.4186,
-      "targetMedianPrice": 86.0
+      "targetMeanPrice": 89.90698,
+      "targetMedianPrice": 85.0
     },
     "INTU": {
       "numberOfAnalystOpinions": 32,
       "recommendationKey": "buy",
       "targetHighPrice": 670.0,
       "targetLowPrice": 270.0,
-      "targetMeanPrice": 358.54813,
-      "targetMedianPrice": 337.27
+      "targetMeanPrice": 356.83344,
+      "targetMedianPrice": 332.5
     },
     "ISRG": {
       "numberOfAnalystOpinions": 31,
@@ -1838,7 +1835,7 @@
       "recommendationKey": "buy",
       "targetHighPrice": 1700.0,
       "targetLowPrice": 940.0,
-      "targetMeanPrice": 1470.0565,
+      "targetMeanPrice": 1479.3713,
       "targetMedianPrice": 1573.0
     },
     "LMT": {
@@ -1914,12 +1911,12 @@
       "targetMedianPrice": 198.0
     },
     "MO": {
-      "numberOfAnalystOpinions": 8,
-      "recommendationKey": "buy",
+      "numberOfAnalystOpinions": 7,
+      "recommendationKey": "hold",
       "targetHighPrice": 85.0,
       "targetLowPrice": 59.0,
-      "targetMeanPrice": 74.75,
-      "targetMedianPrice": 77.0
+      "targetMeanPrice": 73.57143,
+      "targetMedianPrice": 72.0
     },
     "MRK": {
       "numberOfAnalystOpinions": 26,
@@ -1958,7 +1955,7 @@
       "recommendationKey": "buy",
       "targetHighPrice": 117.0,
       "targetLowPrice": 56.0,
-      "targetMeanPrice": 94.47368,
+      "targetMeanPrice": 94.31053,
       "targetMedianPrice": 99.0
     },
     "NFLX": {
@@ -2038,7 +2035,7 @@
       "recommendationKey": "buy",
       "targetHighPrice": 273.0,
       "targetLowPrice": 80.0,
-      "targetMeanPrice": 222.9,
+      "targetMeanPrice": 221.92654,
       "targetMedianPrice": 235.0
     },
     "PM": {
@@ -2146,12 +2143,12 @@
       "targetMedianPrice": 99.2
     },
     "UNH": {
-      "numberOfAnalystOpinions": 25,
-      "recommendationKey": "strong_buy",
+      "numberOfAnalystOpinions": 26,
+      "recommendationKey": "buy",
       "targetHighPrice": 531.0,
-      "targetLowPrice": 385.0,
-      "targetMeanPrice": 478.48,
-      "targetMedianPrice": 490.0
+      "targetLowPrice": 354.03,
+      "targetMeanPrice": 473.69345,
+      "targetMedianPrice": 488.5
     },
     "UNP": {
       "numberOfAnalystOpinions": 24,
