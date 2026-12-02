@@ -110,10 +110,10 @@
       "earnings": {
         "confirmed": true,
         "date": "2027-01-28",
-        "eps_estimate": 2.9588,
+        "eps_estimate": 2.9581,
         "finnhub": "2027-01-27",
         "hour": "amc",
-        "revenue_estimate": 159487226142,
+        "revenue_estimate": 159451973892,
         "yahoo": "2027-01-28"
       }
     },
@@ -124,10 +124,10 @@
       "earnings": {
         "confirmed": true,
         "date": "2027-02-03",
-        "eps_estimate": 3.9601,
+        "eps_estimate": 3.9564,
         "finnhub": "2027-02-02",
         "hour": "bmo",
-        "revenue_estimate": 18777365976,
+        "revenue_estimate": 18776658300,
         "yahoo": "2027-02-03"
       },
       "ex_dividend": {
@@ -136,11 +136,10 @@
     },
     "ABT": {
       "earnings": {
-        "confirmed": false,
-        "date": "2027-01-20",
-        "eps_estimate": 1.6546,
+        "confirmed": true,
+        "date": "2027-01-28",
         "finnhub": "2027-01-20",
-        "revenue_estimate": 13350765507,
+        "hour": "bmo",
         "yahoo": "2027-01-28"
       }
     },
@@ -148,10 +147,10 @@
       "earnings": {
         "confirmed": true,
         "date": "2026-12-17",
-        "eps_estimate": 3.9911,
+        "eps_estimate": 3.9896,
         "finnhub": "2026-12-17",
         "hour": "bmo",
-        "revenue_estimate": 19584542107,
+        "revenue_estimate": 19577876107,
         "yahoo": "2026-12-17"
       }
     },
@@ -176,17 +175,16 @@
         "eps_estimate": 4.4608,
         "finnhub": "2027-02-10",
         "hour": "amc",
-        "revenue_estimate": 11366044150,
+        "revenue_estimate": 11366062194,
         "yahoo": "2027-02-11"
       }
     },
     "AMD": {
       "earnings": {
-        "confirmed": true,
+        "confirmed": false,
         "date": "2027-02-02",
         "eps_estimate": 2.9756,
         "finnhub": "2027-02-01",
-        "hour": "amc",
         "revenue_estimate": 17224486682,
         "yahoo": "2027-02-02"
       }
@@ -206,23 +204,21 @@
     },
     "AMT": {
       "earnings": {
-        "confirmed": true,
+        "confirmed": false,
         "date": "2027-02-23",
-        "eps_estimate": 1.647,
+        "eps_estimate": 1.6402,
         "finnhub": "2027-02-22",
-        "hour": "bmo",
-        "revenue_estimate": 2798091940,
+        "revenue_estimate": 2799670227,
         "yahoo": "2027-02-23"
       }
     },
     "AMZN": {
       "earnings": {
-        "confirmed": true,
+        "confirmed": false,
         "date": "2027-02-04",
         "eps_estimate": 2.4431,
         "finnhub": "2027-02-03",
-        "hour": "amc",
-        "revenue_estimate": 249795119938,
+        "revenue_estimate": 249938518637,
         "yahoo": "2027-02-04"
       }
     },
@@ -230,9 +226,9 @@
       "earnings": {
         "confirmed": false,
         "date": "2027-02-09",
-        "eps_estimate": 1.315,
+        "eps_estimate": 1.3137,
         "finnhub": "2027-02-10",
-        "revenue_estimate": 4054076363,
+        "revenue_estimate": 4051267436,
         "yahoo": "2027-02-09"
       }
     },
@@ -240,10 +236,10 @@
       "earnings": {
         "confirmed": true,
         "date": "2026-12-09",
-        "eps_estimate": 3.8912,
+        "eps_estimate": 3.8908,
         "finnhub": "2026-12-09",
         "hour": "amc",
-        "revenue_estimate": 35590288667,
+        "revenue_estimate": 35587977826,
         "yahoo": "2026-12-09"
       }
     },
@@ -262,10 +258,10 @@
       "earnings": {
         "confirmed": true,
         "date": "2027-01-26",
-        "eps_estimate": -0.8543,
+        "eps_estimate": -0.8478,
         "finnhub": "2027-01-25",
         "hour": "bmo",
-        "revenue_estimate": 26381404008,
+        "revenue_estimate": 26322595241,
         "yahoo": "2027-01-26"
       }
     },
@@ -291,12 +287,11 @@
         "date": "2026-12-31"
       },
       "earnings": {
-        "confirmed": false,
-        "date": "2027-02-16",
-        "eps_estimate": 2.2196,
+        "confirmed": true,
+        "date": "2027-02-24",
         "finnhub": "2027-02-16",
-        "revenue_estimate": 6609001331,
-        "yahoo": null
+        "hour": "amc",
+        "yahoo": "2027-02-24"
       },
       "ex_dividend": {
         "date": "2026-12-11"
@@ -322,9 +317,9 @@
       "earnings": {
         "confirmed": false,
         "date": "2027-02-04",
-        "eps_estimate": 1.5168,
+        "eps_estimate": 1.5166,
         "finnhub": "2027-02-03",
-        "revenue_estimate": 12792903076,
+        "revenue_estimate": 12814414965,
         "yahoo": "2027-02-04"
       }
     },
@@ -341,10 +336,10 @@
       "earnings": {
         "confirmed": false,
         "date": "2027-02-26",
-        "eps_estimate": 8336.8125,
+        "eps_estimate": 8426.7246,
         "finnhub": "2027-02-26",
-        "revenue_estimate": 101702965629,
-        "yahoo": null
+        "revenue_estimate": 101808066829,
+        "yahoo": "2027-03-01"
       }
     },
     "C": {
@@ -362,7 +357,7 @@
       "earnings": {
         "confirmed": true,
         "date": "2027-02-02",
-        "eps_estimate": 6.5471,
+        "eps_estimate": 6.5706,
         "finnhub": "2027-02-02",
         "hour": "bmo",
         "revenue_estimate": 20963620600,
@@ -374,12 +369,11 @@
         "date": "2027-01-27"
       },
       "earnings": {
-        "confirmed": true,
+        "confirmed": false,
         "date": "2027-01-28",
-        "eps_estimate": 0.623,
+        "eps_estimate": 0.6219,
         "finnhub": "2027-01-27",
-        "hour": "bmo",
-        "revenue_estimate": 30712364714,
+        "revenue_estimate": 30681101186,
         "yahoo": "2027-01-28"
       },
       "ex_dividend": {
@@ -405,12 +399,11 @@
         "date": "2026-12-01"
       },
       "earnings": {
-        "confirmed": true,
+        "confirmed": false,
         "date": "2027-02-04",
-        "eps_estimate": 3.5682,
+        "eps_estimate": 3.6054,
         "finnhub": "2027-02-03",
-        "hour": "bmo",
-        "revenue_estimate": 20218014663,
+        "revenue_estimate": 20278473889,
         "yahoo": "2027-02-04"
       }
     },
@@ -421,7 +414,7 @@
       "earnings": {
         "confirmed": true,
         "date": "2026-12-10",
-        "eps_estimate": 5.0204,
+        "eps_estimate": 5.0201,
         "finnhub": "2026-12-10",
         "hour": "amc",
         "revenue_estimate": 75976096176,
@@ -432,10 +425,10 @@
       "earnings": {
         "confirmed": true,
         "date": "2026-12-02",
-        "eps_estimate": 3.4717,
+        "eps_estimate": 3.4723,
         "finnhub": "2026-12-02",
         "hour": "amc",
-        "revenue_estimate": 11570800208,
+        "revenue_estimate": 11579922195,
         "yahoo": "2026-12-02"
       }
     },
@@ -462,7 +455,7 @@
         "date": "2027-02-09",
         "eps_estimate": 1.062,
         "finnhub": "2027-02-08",
-        "revenue_estimate": 108941401295,
+        "revenue_estimate": 109010067842,
         "yahoo": "2027-02-09"
       }
     },
@@ -473,9 +466,9 @@
       "earnings": {
         "confirmed": false,
         "date": "2027-01-29",
-        "eps_estimate": 5.7445,
+        "eps_estimate": 5.7187,
         "finnhub": "2027-01-28",
-        "revenue_estimate": 67545399976,
+        "revenue_estimate": 67591133311,
         "yahoo": "2027-01-29"
       }
     },
@@ -489,21 +482,21 @@
     },
     "DELL": {
       "earnings": {
-        "confirmed": false,
-        "date": "2027-02-01",
-        "eps_estimate": 7.6373,
-        "finnhub": "2027-02-01",
-        "revenue_estimate": 54685459389,
+        "confirmed": true,
+        "date": "2027-02-25",
+        "eps_estimate": 8.662,
+        "finnhub": "2027-02-26",
+        "hour": "amc",
+        "revenue_estimate": 57845986672,
         "yahoo": "2027-02-25"
       }
     },
     "DHR": {
       "earnings": {
-        "confirmed": true,
+        "confirmed": false,
         "date": "2027-01-27",
         "eps_estimate": 2.5005,
         "finnhub": "2027-01-26",
-        "hour": "bmo",
         "revenue_estimate": 7568467936,
         "yahoo": "2027-01-27"
       }
@@ -513,11 +506,12 @@
         "date": "2027-07-13"
       },
       "earnings": {
-        "confirmed": false,
+        "confirmed": true,
         "date": "2027-02-01",
-        "eps_estimate": 2.0494,
+        "eps_estimate": 2.0886,
         "finnhub": "2027-02-01",
-        "revenue_estimate": 28288095089,
+        "hour": "bmo",
+        "revenue_estimate": 28272143381,
         "yahoo": "2027-02-01"
       },
       "ex_dividend": {
@@ -531,7 +525,7 @@
       "earnings": {
         "confirmed": true,
         "date": "2027-02-09",
-        "eps_estimate": 1.4564,
+        "eps_estimate": 1.4468,
         "finnhub": "2027-02-08",
         "hour": "bmo",
         "revenue_estimate": 8163715617,
@@ -543,11 +537,12 @@
         "date": "2026-12-10"
       },
       "earnings": {
-        "confirmed": false,
+        "confirmed": true,
         "date": "2027-02-02",
-        "eps_estimate": 1.6358,
+        "eps_estimate": 1.6353,
         "finnhub": "2027-02-01",
-        "revenue_estimate": 4643062475,
+        "hour": "bmo",
+        "revenue_estimate": 4641495288,
         "yahoo": "2027-02-02"
       }
     },
@@ -555,29 +550,36 @@
       "earnings": {
         "confirmed": true,
         "date": "2027-02-02",
-        "finnhub": "2026-12-16",
+        "finnhub": "2027-03-17",
         "hour": "amc",
         "yahoo": "2027-02-02"
+      }
+    },
+    "GBC": {
+      "earnings": {
+        "confirmed": false,
+        "date": "2027-02-25",
+        "finnhub": null,
+        "yahoo": "2027-02-25"
       }
     },
     "GD": {
       "earnings": {
         "confirmed": false,
         "date": "2027-01-27",
-        "eps_estimate": 4.6976,
+        "eps_estimate": 4.6932,
         "finnhub": "2027-01-26",
-        "revenue_estimate": 15200781900,
+        "revenue_estimate": 15190428309,
         "yahoo": "2027-01-27"
       }
     },
     "GE": {
       "earnings": {
-        "confirmed": true,
+        "confirmed": false,
         "date": "2027-01-21",
         "eps_estimate": 2.0913,
         "finnhub": "2027-01-20",
-        "hour": "bmo",
-        "revenue_estimate": 13713888186,
+        "revenue_estimate": 13675424175,
         "yahoo": "2027-01-21"
       }
     },
@@ -585,10 +587,10 @@
       "earnings": {
         "confirmed": true,
         "date": "2027-01-27",
-        "eps_estimate": 6.7205,
+        "eps_estimate": 6.818,
         "finnhub": "2027-01-27",
         "hour": "bmo",
-        "revenue_estimate": 13977739813,
+        "revenue_estimate": 13974480624,
         "yahoo": "2027-01-27"
       }
     },
@@ -597,11 +599,12 @@
         "date": "2026-12-30"
       },
       "earnings": {
-        "confirmed": false,
+        "confirmed": true,
         "date": "2027-02-09",
-        "eps_estimate": 1.22,
+        "eps_estimate": 1.2106,
         "finnhub": "2027-02-08",
-        "revenue_estimate": 8514445603,
+        "hour": "amc",
+        "revenue_estimate": 8518748218,
         "yahoo": "2027-02-09"
       },
       "ex_dividend": {
@@ -615,10 +618,10 @@
       "earnings": {
         "confirmed": true,
         "date": "2027-01-27",
-        "eps_estimate": 2.6629,
+        "eps_estimate": 2.695,
         "finnhub": "2027-01-27",
         "hour": "bmo",
-        "revenue_estimate": 45677367677,
+        "revenue_estimate": 46237806220,
         "yahoo": "2027-01-27"
       },
       "ex_dividend": {
@@ -630,11 +633,12 @@
         "date": "2026-12-14"
       },
       "earnings": {
-        "confirmed": false,
+        "confirmed": true,
         "date": "2027-02-03",
-        "eps_estimate": 3.2277,
+        "eps_estimate": 3.2257,
         "finnhub": "2027-02-02",
-        "revenue_estimate": 146380973139,
+        "hour": "amc",
+        "revenue_estimate": 146463305787,
         "yahoo": "2027-02-03"
       },
       "ex_dividend": {
@@ -648,10 +652,10 @@
       "earnings": {
         "confirmed": true,
         "date": "2027-02-03",
-        "eps_estimate": 3.2277,
+        "eps_estimate": 3.2257,
         "finnhub": "2027-02-02",
         "hour": "amc",
-        "revenue_estimate": 146380973139,
+        "revenue_estimate": 146463305787,
         "yahoo": "2027-02-03"
       },
       "ex_dividend": {
@@ -693,21 +697,21 @@
         "date": "2026-12-10"
       },
       "earnings": {
-        "confirmed": false,
+        "confirmed": true,
         "date": "2027-01-27",
         "eps_estimate": 4.6731,
         "finnhub": "2027-01-26",
+        "hour": "amc",
         "revenue_estimate": 20584185587,
         "yahoo": "2027-01-27"
       }
     },
     "INTC": {
       "earnings": {
-        "confirmed": false,
-        "date": "2027-01-20",
-        "eps_estimate": 0.2541,
+        "confirmed": true,
+        "date": "2027-01-28",
         "finnhub": "2027-01-20",
-        "revenue_estimate": 15847129407,
+        "hour": "amc",
         "yahoo": "2027-01-28"
       }
     },
@@ -717,11 +721,11 @@
       },
       "earnings": {
         "confirmed": false,
-        "date": "2027-02-24",
-        "eps_estimate": 3.7851,
+        "date": "2027-02-25",
+        "eps_estimate": 3.2734,
         "finnhub": "2027-02-24",
-        "revenue_estimate": 5082335599,
-        "yahoo": null
+        "revenue_estimate": 5054217340,
+        "yahoo": "2027-02-25"
       },
       "ex_dividend": {
         "date": "2027-01-08"
@@ -744,10 +748,10 @@
       "earnings": {
         "confirmed": true,
         "date": "2027-01-26",
-        "eps_estimate": 2.9378,
+        "eps_estimate": 2.9391,
         "finnhub": "2027-01-26",
         "hour": "bmo",
-        "revenue_estimate": 26677062037,
+        "revenue_estimate": 26682855114,
         "yahoo": "2027-01-26"
       }
     },
@@ -755,7 +759,7 @@
       "earnings": {
         "confirmed": true,
         "date": "2027-01-14",
-        "eps_estimate": 5.9036,
+        "eps_estimate": 5.8843,
         "finnhub": "2027-01-14",
         "hour": "bmo",
         "revenue_estimate": 51750699008,
@@ -767,10 +771,11 @@
         "date": "2026-12-15"
       },
       "earnings": {
-        "confirmed": false,
+        "confirmed": true,
         "date": "2027-02-09",
         "eps_estimate": 0.6267,
         "finnhub": "2027-02-08",
+        "hour": "bmo",
         "revenue_estimate": 11614181851,
         "yahoo": "2027-02-09"
       },
@@ -783,10 +788,11 @@
         "date": "2026-12-17"
       },
       "earnings": {
-        "confirmed": false,
+        "confirmed": true,
         "date": "2027-02-04",
         "eps_estimate": 4.5391,
         "finnhub": "2027-02-03",
+        "hour": "bmo",
         "revenue_estimate": 9312277032,
         "yahoo": "2027-02-04"
       },
@@ -814,9 +820,9 @@
       "earnings": {
         "confirmed": false,
         "date": "2027-01-26",
-        "eps_estimate": 8.2987,
+        "eps_estimate": 8.2994,
         "finnhub": "2027-01-27",
-        "revenue_estimate": 22886473063,
+        "revenue_estimate": 22876530906,
         "yahoo": "2027-01-26"
       },
       "ex_dividend": {
@@ -826,6 +832,13 @@
     "LOW": {
       "dividend_payment": {
         "date": "2027-02-03"
+      },
+      "earnings": {
+        "confirmed": true,
+        "date": "2027-02-24",
+        "finnhub": null,
+        "hour": "bmo",
+        "yahoo": "2027-02-24"
       },
       "ex_dividend": {
         "date": "2027-01-20"
@@ -838,7 +851,7 @@
       "earnings": {
         "confirmed": true,
         "date": "2027-01-27",
-        "eps_estimate": 2.3877,
+        "eps_estimate": 2.3881,
         "finnhub": "2027-01-26",
         "hour": "amc",
         "revenue_estimate": 8800290352,
@@ -852,10 +865,10 @@
       "earnings": {
         "confirmed": true,
         "date": "2027-01-28",
-        "eps_estimate": 5.2801,
+        "eps_estimate": 5.2843,
         "finnhub": "2027-01-27",
         "hour": "bmo",
-        "revenue_estimate": 10215618486,
+        "revenue_estimate": 10221230296,
         "yahoo": "2027-01-28"
       }
     },
@@ -864,11 +877,10 @@
         "date": "2026-12-15"
       },
       "earnings": {
-        "confirmed": false,
-        "date": "2027-02-09",
-        "eps_estimate": 3.2059,
+        "confirmed": true,
+        "date": "2027-02-11",
         "finnhub": "2027-02-09",
-        "revenue_estimate": 7146916307,
+        "hour": "bmo",
         "yahoo": "2027-02-11"
       },
       "ex_dividend": {
@@ -877,21 +889,21 @@
     },
     "MDLZ": {
       "earnings": {
-        "confirmed": false,
+        "confirmed": true,
         "date": "2027-02-02",
         "eps_estimate": 0.8996,
         "finnhub": "2027-02-01",
+        "hour": "amc",
         "revenue_estimate": 10789959268,
         "yahoo": "2027-02-02"
       }
     },
     "MDT": {
       "earnings": {
-        "confirmed": false,
-        "date": "2027-02-15",
-        "eps_estimate": 1.4385,
+        "confirmed": true,
+        "date": "2027-02-23",
         "finnhub": "2027-02-15",
-        "revenue_estimate": 9619438606,
+        "hour": "bmo",
         "yahoo": "2027-02-23"
       }
     },
@@ -899,9 +911,9 @@
       "earnings": {
         "confirmed": false,
         "date": "2027-01-27",
-        "eps_estimate": 8.5681,
+        "eps_estimate": 8.5502,
         "finnhub": "2027-01-26",
-        "revenue_estimate": 76722852813,
+        "revenue_estimate": 76728319951,
         "yahoo": "2027-01-27"
       }
     },
@@ -910,11 +922,10 @@
         "date": "2026-12-11"
       },
       "earnings": {
-        "confirmed": true,
+        "confirmed": false,
         "date": "2027-01-19",
         "eps_estimate": 2.0465,
         "finnhub": "2027-01-18",
-        "hour": "bmo",
         "revenue_estimate": 6406213496,
         "yahoo": "2027-01-19"
       }
@@ -923,10 +934,10 @@
       "earnings": {
         "confirmed": true,
         "date": "2027-01-28",
-        "eps_estimate": 1.4261,
+        "eps_estimate": 1.4264,
         "finnhub": "2027-01-28",
         "hour": "bmo",
-        "revenue_estimate": 5327844435,
+        "revenue_estimate": 5338620398,
         "yahoo": "2027-01-28"
       }
     },
@@ -963,10 +974,11 @@
         "date": "2026-12-10"
       },
       "earnings": {
-        "confirmed": false,
+        "confirmed": true,
         "date": "2027-01-27",
-        "eps_estimate": 4.9626,
+        "eps_estimate": 4.9621,
         "finnhub": "2027-01-26",
+        "hour": "amc",
         "revenue_estimate": 98626664160,
         "yahoo": "2027-01-27"
       }
@@ -975,10 +987,10 @@
       "earnings": {
         "confirmed": true,
         "date": "2026-12-17",
-        "eps_estimate": 39.3702,
+        "eps_estimate": 39.3915,
         "finnhub": "2026-12-17",
         "hour": "amc",
-        "revenue_estimate": 63792594667,
+        "revenue_estimate": 63819965208,
         "yahoo": "2026-12-17"
       }
     },
@@ -997,22 +1009,22 @@
     },
     "NFLX": {
       "earnings": {
-        "confirmed": false,
+        "confirmed": true,
         "date": "2027-01-19",
         "eps_estimate": 0.6892,
         "finnhub": "2027-01-18",
+        "hour": "amc",
         "revenue_estimate": 13713263713,
         "yahoo": "2027-01-19"
       }
     },
     "NOW": {
       "earnings": {
-        "confirmed": true,
+        "confirmed": false,
         "date": "2027-01-27",
-        "eps_estimate": 1.0871,
+        "eps_estimate": 1.0787,
         "finnhub": "2027-01-26",
-        "hour": "amc",
-        "revenue_estimate": 4411513430,
+        "revenue_estimate": 4412317744,
         "yahoo": "2027-01-27"
       }
     },
@@ -1021,12 +1033,13 @@
         "date": "2026-12-23"
       },
       "earnings": {
-        "confirmed": false,
-        "date": "2027-02-23",
+        "confirmed": true,
+        "date": "2027-02-24",
         "eps_estimate": 2.9375,
         "finnhub": "2027-02-23",
-        "revenue_estimate": 133310409753,
-        "yahoo": null
+        "hour": "amc",
+        "revenue_estimate": 133377095853,
+        "yahoo": "2027-02-24"
       },
       "ex_dividend": {
         "date": "2026-12-02"
@@ -1037,22 +1050,20 @@
         "date": "2026-12-15"
       },
       "earnings": {
-        "confirmed": false,
+        "confirmed": true,
         "date": "2027-02-23",
-        "eps_estimate": 0.4399,
+        "eps_estimate": 0.4424,
         "finnhub": "2027-02-22",
-        "revenue_estimate": 1596461160,
+        "hour": "amc",
+        "revenue_estimate": 1596903452,
         "yahoo": "2027-02-23"
-      },
-      "ex_dividend": {
-        "date": "2026-11-30"
       }
     },
     "ORCL": {
       "earnings": {
         "confirmed": true,
         "date": "2026-12-14",
-        "eps_estimate": 1.934,
+        "eps_estimate": 1.9338,
         "finnhub": "2026-12-14",
         "hour": "amc",
         "revenue_estimate": 21747851113,
@@ -1061,11 +1072,12 @@
     },
     "PANW": {
       "earnings": {
-        "confirmed": false,
+        "confirmed": true,
         "date": "2027-02-16",
-        "eps_estimate": 1.0415,
+        "eps_estimate": 1.0448,
         "finnhub": "2027-02-15",
-        "revenue_estimate": 3609793576,
+        "hour": "amc",
+        "revenue_estimate": 3613826146,
         "yahoo": "2027-02-16"
       }
     },
@@ -1074,10 +1086,11 @@
         "date": "2027-01-06"
       },
       "earnings": {
-        "confirmed": false,
+        "confirmed": true,
         "date": "2027-02-02",
         "eps_estimate": 2.2633,
         "finnhub": "2027-02-01",
+        "hour": "bmo",
         "revenue_estimate": 30718622911,
         "yahoo": "2027-02-02"
       },
@@ -1090,11 +1103,12 @@
         "date": "2026-12-07"
       },
       "earnings": {
-        "confirmed": false,
+        "confirmed": true,
         "date": "2027-02-02",
-        "eps_estimate": 0.6923,
+        "eps_estimate": 0.692,
         "finnhub": "2027-02-01",
-        "revenue_estimate": 17370714653,
+        "hour": "bmo",
+        "revenue_estimate": 17385612153,
         "yahoo": "2027-02-02"
       }
     },
@@ -1109,23 +1123,21 @@
     },
     "PLTR": {
       "earnings": {
-        "confirmed": true,
+        "confirmed": false,
         "date": "2027-02-01",
-        "eps_estimate": 0.5309,
+        "eps_estimate": 0.5337,
         "finnhub": "2027-02-01",
-        "hour": "amc",
-        "revenue_estimate": 2707598374,
+        "revenue_estimate": 2712394730,
         "yahoo": "2027-02-01"
       }
     },
     "PM": {
       "earnings": {
-        "confirmed": true,
+        "confirmed": false,
         "date": "2027-02-04",
-        "eps_estimate": 1.875,
+        "eps_estimate": 1.8736,
         "finnhub": "2027-02-04",
-        "hour": "bmo",
-        "revenue_estimate": 11153553233,
+        "revenue_estimate": 11144639778,
         "yahoo": "2027-02-04"
       }
     },
@@ -1134,11 +1146,10 @@
         "date": "2026-12-17"
       },
       "earnings": {
-        "confirmed": true,
+        "confirmed": false,
         "date": "2027-02-03",
         "eps_estimate": 2.2992,
         "finnhub": "2027-02-02",
-        "hour": "amc",
         "revenue_estimate": 11037680569,
         "yahoo": "2027-02-03"
       },
@@ -1159,20 +1170,22 @@
     },
     "SBUX": {
       "earnings": {
-        "confirmed": false,
+        "confirmed": true,
         "date": "2027-01-27",
         "eps_estimate": 0.768,
         "finnhub": "2027-01-26",
-        "revenue_estimate": 9549524916,
+        "hour": "amc",
+        "revenue_estimate": 9546129173,
         "yahoo": "2027-01-27"
       }
     },
     "SCHW": {
       "earnings": {
-        "confirmed": true,
-        "date": "2027-01-21",
+        "confirmed": false,
+        "date": "2027-01-19",
+        "eps_estimate": 1.7495,
         "finnhub": "2027-01-19",
-        "hour": "bmo",
+        "revenue_estimate": 7534070645,
         "yahoo": "2027-01-21"
       }
     },
@@ -1180,7 +1193,7 @@
       "earnings": {
         "confirmed": false,
         "date": "2027-01-27",
-        "eps_estimate": 7.2699,
+        "eps_estimate": 7.2629,
         "finnhub": "2027-01-27",
         "revenue_estimate": 12662010454,
         "yahoo": "2027-02-10"
@@ -1191,20 +1204,20 @@
         "date": "2026-12-07"
       },
       "earnings": {
-        "confirmed": false,
-        "date": "2027-02-17",
-        "eps_estimate": 0.4001,
+        "confirmed": true,
+        "date": "2027-02-25",
         "finnhub": "2027-02-17",
-        "revenue_estimate": 7129372187,
-        "yahoo": null
+        "hour": "bmo",
+        "yahoo": "2027-02-25"
       }
     },
     "T": {
       "earnings": {
-        "confirmed": false,
+        "confirmed": true,
         "date": "2027-01-27",
         "eps_estimate": 0.5519,
-        "finnhub": "2027-01-26",
+        "finnhub": "2027-01-27",
+        "hour": "bmo",
         "revenue_estimate": 35330808776,
         "yahoo": "2027-01-27"
       }
@@ -1214,10 +1227,11 @@
         "date": "2027-01-15"
       },
       "earnings": {
-        "confirmed": false,
+        "confirmed": true,
         "date": "2027-01-28",
         "eps_estimate": 7.1934,
         "finnhub": "2027-01-27",
+        "hour": "bmo",
         "revenue_estimate": 12977592656,
         "yahoo": "2027-01-28"
       },
@@ -1240,11 +1254,12 @@
     },
     "TSLA": {
       "earnings": {
-        "confirmed": false,
+        "confirmed": true,
         "date": "2027-01-27",
-        "eps_estimate": 0.4629,
+        "eps_estimate": 0.4716,
         "finnhub": "2027-01-26",
-        "revenue_estimate": 29641523258,
+        "hour": "amc",
+        "revenue_estimate": 29425628263,
         "yahoo": "2027-01-27"
       }
     },
@@ -1261,11 +1276,12 @@
     },
     "UBER": {
       "earnings": {
-        "confirmed": false,
+        "confirmed": true,
         "date": "2027-02-03",
-        "eps_estimate": 1.0193,
+        "eps_estimate": 1.0211,
         "finnhub": "2027-02-02",
-        "revenue_estimate": 15963329337,
+        "hour": "bmo",
+        "revenue_estimate": 15964087809,
         "yahoo": "2027-02-03"
       }
     },
@@ -1274,9 +1290,10 @@
         "date": "2026-12-15"
       },
       "earnings": {
-        "confirmed": false,
+        "confirmed": true,
         "date": "2027-01-12",
         "finnhub": "2027-01-25",
+        "hour": "bmo",
         "yahoo": "2027-01-12"
       },
       "ex_dividend": {
@@ -1305,12 +1322,11 @@
         "date": "2026-12-03"
       },
       "earnings": {
-        "confirmed": true,
+        "confirmed": false,
         "date": "2027-01-26",
-        "eps_estimate": 2.7934,
+        "eps_estimate": 2.7935,
         "finnhub": "2027-01-26",
-        "hour": "bmo",
-        "revenue_estimate": 25979875328,
+        "revenue_estimate": 25978226564,
         "yahoo": "2027-01-26"
       }
     },
@@ -1318,8 +1334,10 @@
       "earnings": {
         "confirmed": true,
         "date": "2027-01-15",
-        "finnhub": "2027-01-19",
+        "eps_estimate": 1.4229,
+        "finnhub": "2027-01-15",
         "hour": "bmo",
+        "revenue_estimate": 8155872573,
         "yahoo": "2027-01-15"
       }
     },
@@ -1332,17 +1350,16 @@
         "date": "2027-01-26",
         "eps_estimate": 3.7026,
         "finnhub": "2027-01-27",
-        "revenue_estimate": 12454781818,
+        "revenue_estimate": 12453850323,
         "yahoo": "2027-01-26"
       }
     },
     "VZ": {
       "earnings": {
-        "confirmed": true,
+        "confirmed": false,
         "date": "2027-01-28",
         "eps_estimate": 1.1884,
         "finnhub": "2027-01-28",
-        "hour": "bmo",
         "revenue_estimate": 38192704818,
         "yahoo": "2027-01-28"
       }
@@ -1357,7 +1374,7 @@
         "eps_estimate": 1.884,
         "finnhub": "2027-01-14",
         "hour": "bmo",
-        "revenue_estimate": 22575165116,
+        "revenue_estimate": 22570493866,
         "yahoo": "2027-01-14"
       }
     },
@@ -1368,10 +1385,10 @@
       "earnings": {
         "confirmed": true,
         "date": "2027-02-18",
-        "eps_estimate": 0.7886,
+        "eps_estimate": 0.7798,
         "finnhub": "2027-02-18",
         "hour": "bmo",
-        "revenue_estimate": 202264575206,
+        "revenue_estimate": 202091456196,
         "yahoo": "2027-02-18"
       },
       "ex_dividend": {
@@ -1383,25 +1400,26 @@
         "date": "2026-12-10"
       },
       "earnings": {
-        "confirmed": false,
+        "confirmed": true,
         "date": "2027-01-29",
-        "eps_estimate": 4.2235,
+        "eps_estimate": 4.2162,
         "finnhub": "2027-01-28",
+        "hour": "bmo",
         "revenue_estimate": 120975768708,
         "yahoo": "2027-01-29"
       }
     }
   },
-  "events_from": "2026-11-30",
-  "generated": "2026-11-30T17:39:46+00:00",
+  "events_from": "2026-12-01",
+  "generated": "2026-12-02T00:38:06+00:00",
   "tickers": {
     "AAPL": {
-      "numberOfAnalystOpinions": 39,
+      "numberOfAnalystOpinions": 38,
       "recommendationKey": "buy",
       "targetHighPrice": 425.0,
       "targetLowPrice": 250.0,
-      "targetMeanPrice": 345.6313,
-      "targetMedianPrice": 355.0
+      "targetMeanPrice": 347.35843,
+      "targetMedianPrice": 356.5
     },
     "ABBV": {
       "numberOfAnalystOpinions": 27,
@@ -1420,12 +1438,12 @@
       "targetMedianPrice": 120.0
     },
     "ACN": {
-      "numberOfAnalystOpinions": 26,
+      "numberOfAnalystOpinions": 25,
       "recommendationKey": "buy",
       "targetHighPrice": 300.0,
       "targetLowPrice": 163.0,
-      "targetMeanPrice": 237.1573,
-      "targetMedianPrice": 237.5
+      "targetMeanPrice": 239.1636,
+      "targetMedianPrice": 241.0
     },
     "ADBE": {
       "numberOfAnalystOpinions": 33,
@@ -1447,8 +1465,8 @@
       "numberOfAnalystOpinions": 49,
       "recommendationKey": "strong_buy",
       "targetHighPrice": 1250.0,
-      "targetLowPrice": 525.0,
-      "targetMeanPrice": 649.8857,
+      "targetLowPrice": 500.0,
+      "targetMeanPrice": 646.82446,
       "targetMedianPrice": 650.0
     },
     "AMGN": {
@@ -1488,7 +1506,7 @@
       "recommendationKey": "strong_buy",
       "targetHighPrice": 660.0,
       "targetLowPrice": 398.4699,
-      "targetMeanPrice": 523.28064,
+      "targetMeanPrice": 522.2168,
       "targetMedianPrice": 525.0
     },
     "AXP": {
@@ -1496,7 +1514,7 @@
       "recommendationKey": "buy",
       "targetHighPrice": 425.0,
       "targetLowPrice": 329.0,
-      "targetMeanPrice": 363.915,
+      "targetMeanPrice": 363.70667,
       "targetMedianPrice": 361.0
     },
     "BA": {
@@ -1508,11 +1526,11 @@
       "targetMedianPrice": 235.0
     },
     "BAC": {
-      "numberOfAnalystOpinions": 22,
-      "recommendationKey": "strong_buy",
+      "numberOfAnalystOpinions": 23,
+      "recommendationKey": "buy",
       "targetHighPrice": 71.0,
-      "targetLowPrice": 56.0,
-      "targetMeanPrice": 62.47727,
+      "targetLowPrice": 54.0,
+      "targetMeanPrice": 62.1087,
       "targetMedianPrice": 62.0
     },
     "BKNG": {
@@ -1536,7 +1554,7 @@
       "recommendationKey": "buy",
       "targetHighPrice": 80.0,
       "targetLowPrice": 40.0,
-      "targetMeanPrice": 65.29167,
+      "targetMeanPrice": 65.375,
       "targetMedianPrice": 65.5
     },
     "BNY": {
@@ -1556,11 +1574,11 @@
       "targetMedianPrice": 556.0
     },
     "C": {
-      "numberOfAnalystOpinions": 21,
+      "numberOfAnalystOpinions": 22,
       "recommendationKey": "buy",
       "targetHighPrice": 170.0,
       "targetLowPrice": 127.0,
-      "targetMeanPrice": 150.59525,
+      "targetMeanPrice": 150.56818,
       "targetMedianPrice": 150.0
     },
     "CAT": {
@@ -1584,7 +1602,7 @@
       "recommendationKey": "strong_buy",
       "targetHighPrice": 290.0,
       "targetLowPrice": 213.36,
-      "targetMeanPrice": 252.60727,
+      "targetMeanPrice": 252.38,
       "targetMedianPrice": 251.0
     },
     "COP": {
@@ -1597,10 +1615,10 @@
     },
     "COST": {
       "numberOfAnalystOpinions": 36,
-      "recommendationKey": "buy",
+      "recommendationKey": "none",
       "targetHighPrice": 1315.0,
       "targetLowPrice": 770.0,
-      "targetMeanPrice": 1083.6945,
+      "targetMeanPrice": 1087.8611,
       "targetMedianPrice": 1091.0
     },
     "CRM": {
@@ -1608,8 +1626,8 @@
       "recommendationKey": "buy",
       "targetHighPrice": 475.0,
       "targetLowPrice": 165.0,
-      "targetMeanPrice": 282.3666,
-      "targetMedianPrice": 280.0
+      "targetMeanPrice": 281.23453,
+      "targetMedianPrice": 276.0
     },
     "CSCO": {
       "numberOfAnalystOpinions": 24,
@@ -1632,15 +1650,15 @@
       "recommendationKey": "buy",
       "targetHighPrice": 272.0,
       "targetLowPrice": 202.0,
-      "targetMeanPrice": 241.625,
-      "targetMedianPrice": 240.5
+      "targetMeanPrice": 242.29167,
+      "targetMedianPrice": 241.5
     },
     "DE": {
       "numberOfAnalystOpinions": 23,
       "recommendationKey": "buy",
-      "targetHighPrice": 830.0,
+      "targetHighPrice": 853.28,
       "targetLowPrice": 590.0,
-      "targetMeanPrice": 699.18176,
+      "targetMeanPrice": 701.36,
       "targetMedianPrice": 702.0
     },
     "DELL": {
@@ -1648,8 +1666,8 @@
       "recommendationKey": "buy",
       "targetHighPrice": 700.0,
       "targetLowPrice": 325.0,
-      "targetMeanPrice": 493.96,
-      "targetMedianPrice": 510.0
+      "targetMeanPrice": 476.16,
+      "targetMedianPrice": 500.0
     },
     "DHR": {
       "numberOfAnalystOpinions": 21,
@@ -1743,27 +1761,27 @@
       "targetMedianPrice": 380.0
     },
     "GOOGL": {
-      "numberOfAnalystOpinions": 53,
+      "numberOfAnalystOpinions": 54,
       "recommendationKey": "strong_buy",
       "targetHighPrice": 500.0,
       "targetLowPrice": 300.0,
-      "targetMeanPrice": 395.01547,
-      "targetMedianPrice": 387.0
+      "targetMeanPrice": 394.33185,
+      "targetMedianPrice": 390.0
     },
     "GS": {
       "numberOfAnalystOpinions": 21,
       "recommendationKey": "buy",
       "targetHighPrice": 1250.0,
       "targetLowPrice": 730.0,
-      "targetMeanPrice": 1030.7142,
-      "targetMedianPrice": 1000.0
+      "targetMeanPrice": 1031.1904,
+      "targetMedianPrice": 1010.0
     },
     "HD": {
       "numberOfAnalystOpinions": 32,
       "recommendationKey": "buy",
       "targetHighPrice": 417.0,
       "targetLowPrice": 310.0,
-      "targetMeanPrice": 375.40625,
+      "targetMeanPrice": 375.34375,
       "targetMedianPrice": 385.0
     },
     "IBM": {
@@ -1779,7 +1797,7 @@
       "recommendationKey": "hold",
       "targetHighPrice": 160.0,
       "targetLowPrice": 60.0,
-      "targetMeanPrice": 89.90698,
+      "targetMeanPrice": 89.2093,
       "targetMedianPrice": 85.0
     },
     "INTU": {
@@ -1787,7 +1805,7 @@
       "recommendationKey": "buy",
       "targetHighPrice": 670.0,
       "targetLowPrice": 270.0,
-      "targetMeanPrice": 356.83344,
+      "targetMeanPrice": 356.20844,
       "targetMedianPrice": 332.5
     },
     "ISRG": {
@@ -1807,12 +1825,12 @@
       "targetMedianPrice": 280.5
     },
     "JPM": {
-      "numberOfAnalystOpinions": 23,
+      "numberOfAnalystOpinions": 24,
       "recommendationKey": "buy",
       "targetHighPrice": 425.0,
       "targetLowPrice": 312.0,
-      "targetMeanPrice": 373.65216,
-      "targetMedianPrice": 372.0
+      "targetMeanPrice": 374.125,
+      "targetMedianPrice": 373.5
     },
     "KO": {
       "numberOfAnalystOpinions": 25,
@@ -1827,15 +1845,15 @@
       "recommendationKey": "buy",
       "targetHighPrice": 601.0,
       "targetLowPrice": 420.0,
-      "targetMeanPrice": 555.8889,
+      "targetMeanPrice": 557.2,
       "targetMedianPrice": 565.0
     },
     "LLY": {
       "numberOfAnalystOpinions": 29,
       "recommendationKey": "buy",
-      "targetHighPrice": 1700.0,
+      "targetHighPrice": 1720.0,
       "targetLowPrice": 940.0,
-      "targetMeanPrice": 1479.3713,
+      "targetMeanPrice": 1482.6472,
       "targetMedianPrice": 1573.0
     },
     "LMT": {
@@ -1863,12 +1881,12 @@
       "targetMedianPrice": 350.0
     },
     "MA": {
-      "numberOfAnalystOpinions": 39,
+      "numberOfAnalystOpinions": 40,
       "recommendationKey": "strong_buy",
       "targetHighPrice": 800.0,
       "targetLowPrice": 550.0,
-      "targetMeanPrice": 722.72845,
-      "targetMedianPrice": 731.0
+      "targetMeanPrice": 724.5353,
+      "targetMedianPrice": 733.0
     },
     "MCD": {
       "numberOfAnalystOpinions": 29,
@@ -1891,15 +1909,15 @@
       "recommendationKey": "buy",
       "targetHighPrice": 121.0,
       "targetLowPrice": 95.0,
-      "targetMeanPrice": 107.73077,
-      "targetMedianPrice": 108.5
+      "targetMeanPrice": 108.0,
+      "targetMedianPrice": 109.5
     },
     "META": {
       "numberOfAnalystOpinions": 58,
       "recommendationKey": "strong_buy",
       "targetHighPrice": 1050.0,
-      "targetLowPrice": 650.0,
-      "targetMeanPrice": 842.53656,
+      "targetLowPrice": 685.0,
+      "targetMeanPrice": 844.2607,
       "targetMedianPrice": 850.0
     },
     "MMM": {
@@ -1923,7 +1941,7 @@
       "recommendationKey": "buy",
       "targetHighPrice": 186.0,
       "targetLowPrice": 105.0,
-      "targetMeanPrice": 161.525,
+      "targetMeanPrice": 161.56346,
       "targetMedianPrice": 165.0
     },
     "MS": {
@@ -1939,16 +1957,16 @@
       "recommendationKey": "strong_buy",
       "targetHighPrice": 870.0,
       "targetLowPrice": 440.0,
-      "targetMeanPrice": 637.3617,
-      "targetMedianPrice": 631.0
+      "targetMeanPrice": 636.17645,
+      "targetMedianPrice": 630.0
     },
     "MU": {
       "numberOfAnalystOpinions": 45,
       "recommendationKey": "strong_buy",
       "targetHighPrice": 3000.0,
       "targetLowPrice": 361.0,
-      "targetMeanPrice": 1529.6888,
-      "targetMedianPrice": 1540.0
+      "targetMeanPrice": 1503.0222,
+      "targetMedianPrice": 1520.0
     },
     "NEE": {
       "numberOfAnalystOpinions": 19,
@@ -1975,12 +1993,12 @@
       "targetMedianPrice": 155.0
     },
     "NVDA": {
-      "numberOfAnalystOpinions": 59,
+      "numberOfAnalystOpinions": 58,
       "recommendationKey": "buy",
-      "targetHighPrice": 425.0,
+      "targetHighPrice": 369.0,
       "targetLowPrice": 130.0,
-      "targetMeanPrice": 242.4278,
-      "targetMedianPrice": 240.0
+      "targetMeanPrice": 239.10759,
+      "targetMedianPrice": 235.0
     },
     "O": {
       "numberOfAnalystOpinions": 21,
@@ -2019,7 +2037,7 @@
       "recommendationKey": "buy",
       "targetHighPrice": 37.0,
       "targetLowPrice": 25.0,
-      "targetMeanPrice": 30.22115,
+      "targetMeanPrice": 30.25962,
       "targetMedianPrice": 30.0
     },
     "PG": {
@@ -2027,15 +2045,15 @@
       "recommendationKey": "buy",
       "targetHighPrice": 197.0,
       "targetLowPrice": 151.0,
-      "targetMeanPrice": 176.69565,
+      "targetMeanPrice": 177.26086,
       "targetMedianPrice": 180.0
     },
     "PLTR": {
-      "numberOfAnalystOpinions": 29,
+      "numberOfAnalystOpinions": 31,
       "recommendationKey": "buy",
-      "targetHighPrice": 273.0,
+      "targetHighPrice": 274.0,
       "targetLowPrice": 80.0,
-      "targetMeanPrice": 221.92654,
+      "targetMeanPrice": 223.06032,
       "targetMedianPrice": 235.0
     },
     "PM": {
@@ -2083,7 +2101,7 @@
       "recommendationKey": "strong_buy",
       "targetHighPrice": 375.0,
       "targetLowPrice": 85.0,
-      "targetMeanPrice": 244.95833,
+      "targetMeanPrice": 238.91667,
       "targetMedianPrice": 250.0
     },
     "SO": {
@@ -2091,15 +2109,15 @@
       "recommendationKey": "hold",
       "targetHighPrice": 115.0,
       "targetLowPrice": 74.0,
-      "targetMeanPrice": 97.225,
+      "targetMeanPrice": 97.275,
       "targetMedianPrice": 98.0
     },
     "T": {
       "numberOfAnalystOpinions": 23,
       "recommendationKey": "buy",
       "targetHighPrice": 34.0,
-      "targetLowPrice": 20.0,
-      "targetMeanPrice": 27.58696,
+      "targetLowPrice": 19.0,
+      "targetMeanPrice": 27.41304,
       "targetMedianPrice": 27.0
     },
     "TMO": {
@@ -2115,16 +2133,16 @@
       "recommendationKey": "buy",
       "targetHighPrice": 296.0,
       "targetLowPrice": 169.0,
-      "targetMeanPrice": 226.24,
-      "targetMedianPrice": 235.0
+      "targetMeanPrice": 224.72,
+      "targetMedianPrice": 220.0
     },
     "TSLA": {
       "numberOfAnalystOpinions": 41,
       "recommendationKey": "buy",
       "targetHighPrice": 600.0,
       "targetLowPrice": 128.11,
-      "targetMeanPrice": 419.05,
-      "targetMedianPrice": 442.0
+      "targetMeanPrice": 421.97684,
+      "targetMedianPrice": 443.5
     },
     "TXN": {
       "numberOfAnalystOpinions": 29,
@@ -2184,19 +2202,19 @@
     },
     "VZ": {
       "numberOfAnalystOpinions": 22,
-      "recommendationKey": "none",
-      "targetHighPrice": 62.0,
+      "recommendationKey": "buy",
+      "targetHighPrice": 56.0,
       "targetLowPrice": 44.0,
-      "targetMeanPrice": 50.65,
+      "targetMeanPrice": 50.10455,
       "targetMedianPrice": 50.0
     },
     "WFC": {
-      "numberOfAnalystOpinions": 24,
+      "numberOfAnalystOpinions": 25,
       "recommendationKey": "buy",
       "targetHighPrice": 108.0,
-      "targetLowPrice": 88.0,
-      "targetMeanPrice": 97.375,
-      "targetMedianPrice": 97.5
+      "targetLowPrice": 79.0,
+      "targetMeanPrice": 96.64,
+      "targetMedianPrice": 95.0
     },
     "WMT": {
       "numberOfAnalystOpinions": 41,
@@ -2210,8 +2228,8 @@
       "numberOfAnalystOpinions": 22,
       "recommendationKey": "buy",
       "targetHighPrice": 213.0,
-      "targetLowPrice": 160.0,
-      "targetMeanPrice": 184.18182,
+      "targetLowPrice": 162.0,
+      "targetMeanPrice": 184.40909,
       "targetMedianPrice": 184.5
     }
   }
