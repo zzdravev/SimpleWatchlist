@@ -528,9 +528,6 @@
         "finnhub": "2027-01-26",
         "revenue_estimate": 7569864261,
         "yahoo": "2027-01-27"
-      },
-      "ex_dividend": {
-        "date": "2026-12-23"
       }
     },
     "DIS": {
@@ -905,9 +902,6 @@
         "finnhub": "2027-02-15",
         "revenue_estimate": 8756791869,
         "yahoo": "2027-02-23"
-      },
-      "ex_dividend": {
-        "date": "2026-12-23"
       }
     },
     "META": {
@@ -1032,9 +1026,6 @@
       }
     },
     "NVDA": {
-      "dividend_payment": {
-        "date": "2026-12-23"
-      },
       "earnings": {
         "confirmed": false,
         "date": "2027-02-24",
@@ -1395,8 +1386,8 @@
       }
     }
   },
-  "events_from": "2026-12-23",
-  "generated": "2026-12-23T12:50:40+00:00",
+  "events_from": "2026-12-24",
+  "generated": "2026-12-24T12:55:42+00:00",
   "tickers": {
     "AAPL": {
       "numberOfAnalystOpinions": 38,
@@ -1667,8 +1658,8 @@
       "recommendationKey": "buy",
       "targetHighPrice": 195.0,
       "targetLowPrice": 86.0,
-      "targetMeanPrice": 138.42656,
-      "targetMedianPrice": 138.0
+      "targetMeanPrice": 139.89531,
+      "targetMedianPrice": 140.0
     },
     "DUK": {
       "numberOfAnalystOpinions": 19,
@@ -1715,7 +1706,7 @@
       "recommendationKey": "strong_buy",
       "targetHighPrice": 431.0,
       "targetLowPrice": 245.0,
-      "targetMeanPrice": 377.68182,
+      "targetMeanPrice": 379.27274,
       "targetMedianPrice": 380.0
     },
     "GEV": {
@@ -1795,8 +1786,8 @@
       "recommendationKey": "buy",
       "targetHighPrice": 670.0,
       "targetLowPrice": 270.0,
-      "targetMeanPrice": 356.20844,
-      "targetMedianPrice": 332.5
+      "targetMeanPrice": 355.4897,
+      "targetMedianPrice": 327.5
     },
     "ISRG": {
       "numberOfAnalystOpinions": 32,
@@ -1983,11 +1974,11 @@
       "targetMedianPrice": 150.0
     },
     "NVDA": {
-      "numberOfAnalystOpinions": 58,
+      "numberOfAnalystOpinions": 59,
       "recommendationKey": "buy",
-      "targetHighPrice": 350.0,
+      "targetHighPrice": 360.0,
       "targetLowPrice": 135.0,
-      "targetMeanPrice": 231.21103,
+      "targetMeanPrice": 233.3939,
       "targetMedianPrice": 230.0
     },
     "O": {
