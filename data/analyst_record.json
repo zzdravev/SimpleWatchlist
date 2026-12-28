@@ -173,6 +173,9 @@
       }
     },
     "AMAT": {
+      "dividend_payment": {
+        "date": "2027-03-18"
+      },
       "earnings": {
         "confirmed": false,
         "date": "2027-02-11",
@@ -519,10 +522,11 @@
         "date": "2027-01-29"
       },
       "earnings": {
-        "confirmed": false,
+        "confirmed": true,
         "date": "2027-01-27",
         "eps_estimate": 2.5013,
         "finnhub": "2027-01-26",
+        "hour": "bmo",
         "revenue_estimate": 7569864261,
         "yahoo": "2027-01-27"
       }
@@ -1383,8 +1387,8 @@
       }
     }
   },
-  "events_from": "2026-12-25",
-  "generated": "2026-12-25T12:47:36+00:00",
+  "events_from": "2026-12-28",
+  "generated": "2026-12-28T15:01:07+00:00",
   "tickers": {
     "AAPL": {
       "numberOfAnalystOpinions": 38,
@@ -1735,7 +1739,7 @@
       "recommendationKey": "strong_buy",
       "targetHighPrice": 460.0,
       "targetLowPrice": 320.0,
-      "targetMeanPrice": 389.2,
+      "targetMeanPrice": 389.86667,
       "targetMedianPrice": 380.0
     },
     "GOOGL": {
@@ -1911,7 +1915,7 @@
       "recommendationKey": "hold",
       "targetHighPrice": 88.0,
       "targetLowPrice": 59.0,
-      "targetMeanPrice": 74.85714,
+      "targetMeanPrice": 75.42857,
       "targetMedianPrice": 78.0
     },
     "MRK": {
