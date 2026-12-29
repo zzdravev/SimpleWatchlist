@@ -612,9 +612,6 @@
         "hour": "bmo",
         "revenue_estimate": 13675931017,
         "yahoo": "2027-01-21"
-      },
-      "ex_dividend": {
-        "date": "2026-12-28"
       }
     },
     "GEV": {
@@ -737,10 +734,11 @@
     },
     "ISRG": {
       "earnings": {
-        "confirmed": false,
+        "confirmed": true,
         "date": "2027-01-21",
         "eps_estimate": 3.011,
         "finnhub": "2027-01-20",
+        "hour": "amc",
         "revenue_estimate": 3301547526,
         "yahoo": "2027-01-21"
       }
@@ -936,9 +934,6 @@
         "finnhub": "2027-01-28",
         "revenue_estimate": 5336502100,
         "yahoo": "2027-01-28"
-      },
-      "ex_dividend": {
-        "date": "2026-12-28"
       }
     },
     "MRK": {
@@ -993,9 +988,6 @@
         "finnhub": "2027-03-16",
         "revenue_estimate": 70198540092,
         "yahoo": "2027-03-24"
-      },
-      "ex_dividend": {
-        "date": "2026-12-28"
       }
     },
     "NEE": {
@@ -1387,8 +1379,8 @@
       }
     }
   },
-  "events_from": "2026-12-28",
-  "generated": "2026-12-28T15:01:07+00:00",
+  "events_from": "2026-12-29",
+  "generated": "2026-12-29T14:09:19+00:00",
   "tickers": {
     "AAPL": {
       "numberOfAnalystOpinions": 38,
@@ -1747,8 +1739,8 @@
       "recommendationKey": "strong_buy",
       "targetHighPrice": 500.0,
       "targetLowPrice": 300.0,
-      "targetMeanPrice": 391.76465,
-      "targetMedianPrice": 388.5
+      "targetMeanPrice": 393.4432,
+      "targetMedianPrice": 390.0
     },
     "GS": {
       "numberOfAnalystOpinions": 21,
@@ -2027,7 +2019,7 @@
       "recommendationKey": "buy",
       "targetHighPrice": 205.0,
       "targetLowPrice": 151.0,
-      "targetMeanPrice": 181.3913,
+      "targetMeanPrice": 181.47826,
       "targetMedianPrice": 186.0
     },
     "PLTR": {
