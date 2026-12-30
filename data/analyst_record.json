@@ -225,9 +225,6 @@
         "finnhub": "2027-02-22",
         "revenue_estimate": 2799670227,
         "yahoo": "2027-02-23"
-      },
-      "ex_dividend": {
-        "date": "2026-12-29"
       }
     },
     "AMZN": {
@@ -1379,8 +1376,8 @@
       }
     }
   },
-  "events_from": "2026-12-29",
-  "generated": "2026-12-29T14:09:19+00:00",
+  "events_from": "2026-12-30",
+  "generated": "2026-12-30T13:20:01+00:00",
   "tickers": {
     "AAPL": {
       "numberOfAnalystOpinions": 38,
@@ -1811,7 +1808,7 @@
       "recommendationKey": "buy",
       "targetHighPrice": 112.0,
       "targetLowPrice": 88.0,
-      "targetMeanPrice": 101.04,
+      "targetMeanPrice": 101.36,
       "targetMedianPrice": 100.0
     },
     "LIN": {
@@ -1843,7 +1840,7 @@
       "recommendationKey": "buy",
       "targetHighPrice": 290.0,
       "targetLowPrice": 190.0,
-      "targetMeanPrice": 249.75758,
+      "targetMeanPrice": 250.0303,
       "targetMedianPrice": 255.0
     },
     "LRCX": {
@@ -1971,7 +1968,7 @@
       "recommendationKey": "buy",
       "targetHighPrice": 360.0,
       "targetLowPrice": 135.0,
-      "targetMeanPrice": 233.3939,
+      "targetMeanPrice": 231.90237,
       "targetMedianPrice": 230.0
     },
     "O": {
@@ -2047,12 +2044,12 @@
       "targetMedianPrice": 180.0
     },
     "RTX": {
-      "numberOfAnalystOpinions": 24,
+      "numberOfAnalystOpinions": 25,
       "recommendationKey": "buy",
       "targetHighPrice": 250.0,
       "targetLowPrice": 200.0,
-      "targetMeanPrice": 227.83333,
-      "targetMedianPrice": 233.0
+      "targetMeanPrice": 227.8,
+      "targetMedianPrice": 231.0
     },
     "SBUX": {
       "numberOfAnalystOpinions": 31,
@@ -2203,7 +2200,7 @@
       "recommendationKey": "buy",
       "targetHighPrice": 213.0,
       "targetLowPrice": 162.0,
-      "targetMeanPrice": 183.56522,
+      "targetMeanPrice": 183.3913,
       "targetMedianPrice": 182.0
     }
   }
