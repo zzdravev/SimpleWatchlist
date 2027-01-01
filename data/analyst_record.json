@@ -248,9 +248,6 @@
       }
     },
     "AVGO": {
-      "dividend_payment": {
-        "date": "2026-12-31"
-      },
       "earnings": {
         "confirmed": true,
         "date": "2027-03-03",
@@ -300,9 +297,6 @@
       }
     },
     "BKNG": {
-      "dividend_payment": {
-        "date": "2026-12-31"
-      },
       "earnings": {
         "confirmed": false,
         "date": "2027-02-16",
@@ -334,9 +328,6 @@
         "hour": "bmo",
         "revenue_estimate": 12800159542,
         "yahoo": "2027-02-02"
-      },
-      "ex_dividend": {
-        "date": "2026-12-31"
       }
     },
     "BNY": {
@@ -493,9 +484,6 @@
         "date": "2027-02-11",
         "finnhub": "2027-02-17",
         "yahoo": "2027-02-11"
-      },
-      "ex_dividend": {
-        "date": "2026-12-31"
       }
     },
     "DELL": {
@@ -799,9 +787,6 @@
       }
     },
     "LMT": {
-      "dividend_payment": {
-        "date": "2026-12-31"
-      },
       "earnings": {
         "confirmed": false,
         "date": "2027-01-26",
@@ -876,9 +861,6 @@
         "finnhub": "2027-02-01",
         "revenue_estimate": 10769705883,
         "yahoo": "2027-02-02"
-      },
-      "ex_dividend": {
-        "date": "2026-12-31"
       }
     },
     "MDT": {
@@ -1033,9 +1015,6 @@
         "finnhub": "2027-02-22",
         "revenue_estimate": 1592416054,
         "yahoo": "2027-02-23"
-      },
-      "ex_dividend": {
-        "date": "2026-12-31"
       }
     },
     "ORCL": {
@@ -1153,6 +1132,9 @@
         "finnhub": "2027-01-27",
         "revenue_estimate": 9528725423,
         "yahoo": "2027-01-27"
+      },
+      "ex_dividend": {
+        "date": "2027-02-12"
       }
     },
     "SCHW": {
@@ -1166,12 +1148,13 @@
     },
     "SNDK": {
       "earnings": {
-        "confirmed": false,
-        "date": "2027-01-27",
+        "confirmed": true,
+        "date": "2027-01-28",
         "eps_estimate": 7.2562,
         "finnhub": "2027-01-27",
+        "hour": "amc",
         "revenue_estimate": 12662010454,
-        "yahoo": "2027-02-10"
+        "yahoo": "2027-01-28"
       }
     },
     "SO": {
@@ -1300,9 +1283,6 @@
         "hour": "bmo",
         "revenue_estimate": 8144474087,
         "yahoo": "2027-01-15"
-      },
-      "ex_dividend": {
-        "date": "2026-12-31"
       }
     },
     "V": {
@@ -1367,8 +1347,8 @@
       }
     }
   },
-  "events_from": "2026-12-31",
-  "generated": "2026-12-31T13:38:14+00:00",
+  "events_from": "2027-01-01",
+  "generated": "2027-01-01T14:05:32+00:00",
   "tickers": {
     "AAPL": {
       "numberOfAnalystOpinions": 38,
@@ -1419,11 +1399,11 @@
       "targetMedianPrice": 560.0
     },
     "AMD": {
-      "numberOfAnalystOpinions": 49,
+      "numberOfAnalystOpinions": 48,
       "recommendationKey": "strong_buy",
       "targetHighPrice": 1250.0,
       "targetLowPrice": 500.0,
-      "targetMeanPrice": 643.3347,
+      "targetMeanPrice": 644.2375,
       "targetMedianPrice": 650.0
     },
     "AMGN": {
@@ -1459,11 +1439,11 @@
       "targetMedianPrice": 245.0
     },
     "AVGO": {
-      "numberOfAnalystOpinions": 47,
+      "numberOfAnalystOpinions": 46,
       "recommendationKey": "strong_buy",
       "targetHighPrice": 690.0,
       "targetLowPrice": 350.0,
-      "targetMeanPrice": 502.06512,
+      "targetMeanPrice": 504.2839,
       "targetMedianPrice": 490.0
     },
     "AXP": {
@@ -1735,7 +1715,7 @@
       "recommendationKey": "buy",
       "targetHighPrice": 1250.0,
       "targetLowPrice": 730.0,
-      "targetMeanPrice": 1010.5238,
+      "targetMeanPrice": 1003.3809,
       "targetMedianPrice": 1000.0
     },
     "HD": {
@@ -1791,7 +1771,7 @@
       "recommendationKey": "buy",
       "targetHighPrice": 425.0,
       "targetLowPrice": 312.0,
-      "targetMeanPrice": 369.95834,
+      "targetMeanPrice": 369.20834,
       "targetMedianPrice": 371.0
     },
     "KO": {
@@ -1923,16 +1903,16 @@
       "targetMedianPrice": 630.0
     },
     "MU": {
-      "numberOfAnalystOpinions": 46,
+      "numberOfAnalystOpinions": 45,
       "recommendationKey": "strong_buy",
-      "targetHighPrice": 3000.0,
+      "targetHighPrice": 2000.0,
       "targetLowPrice": 361.0,
-      "targetMeanPrice": 1287.3696,
-      "targetMedianPrice": 1175.0
+      "targetMeanPrice": 1249.3112,
+      "targetMedianPrice": 1150.0
     },
     "NEE": {
       "numberOfAnalystOpinions": 19,
-      "recommendationKey": "buy",
+      "recommendationKey": "none",
       "targetHighPrice": 115.0,
       "targetLowPrice": 57.0,
       "targetMeanPrice": 95.04737,
@@ -2151,7 +2131,7 @@
       "recommendationKey": "buy",
       "targetHighPrice": 79.0,
       "targetLowPrice": 59.0,
-      "targetMeanPrice": 68.13636,
+      "targetMeanPrice": 67.86364,
       "targetMedianPrice": 68.0
     },
     "V": {
